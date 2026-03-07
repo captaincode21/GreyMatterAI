@@ -1,0 +1,8 @@
+tensorflow ==2.19.0
+matplotlib
+numpy
+pandas
+seaborn
+sklearn
+cv2
+os
